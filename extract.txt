@@ -1,0 +1,8 @@
+1. Poll the GA6 question page (URL kept in the GA6_URL environment variable, not published) every 30 seconds until a chart is open.
+2. Open the chart. Read the Assignment ID shown on the page.
+3. For Week 1 and Week 2 (dropdown), click each date button (D01..D12).
+4. The exact revenue appears as a small image of digits next to "USD". Screenshot that element and read it with a vision model (or by eye). Do not estimate from bar heights.
+5. Build report.json: {"assignment":"<ID>","values":{"D01":<int>,...,"D12":<int>}} with whole-dollar integers.
+6. Commit report.json, README.md and extract.txt in ONE commit to a public GitHub repo.
+7. Get the full 40-character commit ID and build: https://github.com/<user>/<repo>/blob/<commit-id>/report.json
+8. Paste it into "GitHub report permalink" and click "Submit and grade". Resubmit if the chart is still open and a value was wrong.
